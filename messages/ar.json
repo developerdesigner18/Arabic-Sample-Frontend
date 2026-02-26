@@ -1,0 +1,35 @@
+{
+  "common": {
+    "title": "مساعد الكتابة الذكي",
+    "logout": "تسجيل الخروج",
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "history": "السجل",
+    "dashboard": "لوحة التحكم",
+    "language": "اللغة"
+  },
+  "auth": {
+    "loginTitle": "مرحباً بك",
+    "registerTitle": "إنشاء حساب جديد",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "submit": "إرسال",
+    "noAccount": "ليس لديك حساب؟",
+    "hasAccount": "لديك حساب بالفعل؟"
+  },
+  "writing": {
+    "inputLabel": "ماذا تريد أن تكتب؟",
+    "inputPlaceholder": "أدخل نص رسالة العمل هنا...",
+    "taskLabel": "اختر المهمة",
+    "toneLabel": "اختر الأسلوب",
+    "generate": "توليد النص",
+    "signatureLabel": "التوقيع التلقائي",
+    "outputLabel": "النتيجة المولدة",
+    "copy": "نسخ",
+    "remaining": "المتبقي: {count}"
+  },
+  "history": {
+    "title": "سجل الكتابة",
+    "empty": "لا يوجد سجل بعد."
+  }
+}

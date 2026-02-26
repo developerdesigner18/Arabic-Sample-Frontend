@@ -1,0 +1,35 @@
+{
+  "common": {
+    "title": "Arabic Business AI",
+    "logout": "Logout",
+    "login": "Login",
+    "register": "Register",
+    "history": "History",
+    "dashboard": "Dashboard",
+    "language": "Language"
+  },
+  "auth": {
+    "loginTitle": "Welcome Back",
+    "registerTitle": "Create Account",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Submit",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?"
+  },
+  "writing": {
+    "inputLabel": "What do you want to write?",
+    "inputPlaceholder": "Enter your business message here...",
+    "taskLabel": "Select Task",
+    "toneLabel": "Select Tone",
+    "generate": "Generate Text",
+    "signatureLabel": "Auto Signature",
+    "outputLabel": "Generated Result",
+    "copy": "Copy",
+    "remaining": "Remaining: {count}"
+  },
+  "history": {
+    "title": "Your History",
+    "empty": "No history yet."
+  }
+}
